@@ -143,12 +143,32 @@ footer a:hover{color:var(--blanc)}
     <p class="lead">Écris-nous directement, on répond sous 48 h ouvrées.</p>
     <p style="font-size:17px">contact@oryx-energy.fr</p>
   </div>
-  <form onsubmit="event.preventDefault();this.querySelector('.msg').textContent='Merci ! Ton adresse est notée, on te prévient au lancement.';this.reset();">
-    <input type="email" placeholder="Ton e-mail" required>
-    <input type="text" placeholder="Ta ville (facultatif)">
-    <button class="btn" type="submit" style="border:0;cursor:pointer">Je veux être prévenu</button>
-    <p class="msg" style="color:var(--jaune);font-size:14px;margin-top:12px"></p>
+  <form id="wa" novalidate>
+    <input type="email" name="email" id="mail" placeholder="Ton e-mail" required>
+    <input type="text" name="ville" placeholder="Ta ville (facultatif)">
+    <textarea name="message" rows="3" placeholder="Ton message" style="width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#F4F7FF;font-size:15px;margin-bottom:12px;font-family:inherit;resize:vertical"></textarea>
+    <button class="btn" type="submit" style="border:0;cursor:pointer">Envoyer</button>
+    <p class="msg" style="color:#E8FF00;font-size:14px;margin-top:12px"></p>
   </form>
+  <script>
+  (function(){
+    var f=document.getElementById('wa'), m=f.querySelector('.msg');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var user=(f.email.value||'').trim();
+      if(!user){m.textContent='Il manque ton e-mail.';return;}
+      m.textContent='Envoi en cours...';
+      var box='diana.elouan', host='gmail'+'.com';
+      var target='https://formsubmit.co/ajax/'+box+'@'+host;
+      fetch(target,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({_subject:'Nouveau message depuis le site ORYX',_template:'table',_captcha:'false',
+          'De':user,'Ville':f.ville.value||'non precisee','Message':f.message.value||'(vide)'})})
+      .then(function(r){return r.json();})
+      .then(function(){m.textContent='Merci, ton message est parti. On repond sous 48 h ouvrees.';f.reset();})
+      .catch(function(){m.textContent='Envoi impossible pour le moment. Reessaie dans un instant.';});
+    });
+  })();
+  </script>
 </div></section>
 
 <footer><div class="wrap">
