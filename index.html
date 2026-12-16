@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORYX — L'énergie glacée qui réveille la ville</title>
+<meta name="description" content="ORYX, boisson énergisante 33 cl à la taurine et aux vitamines B6 et B12, sans sucre ajouté.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230A0E17'/><text y='72' x='50' text-anchor='middle' font-size='64' font-family='Arial' font-weight='bold' fill='%23E8FF00'>O</text></svg>">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--noir:#0A0E17;--bleu:#1E6BFF;--jaune:#E8FF00;--gris:#98A2B3;--blanc:#F4F7FF}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--blanc);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,14,23,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:900;letter-spacing:.16em;font-size:20px}
+.logo span{color:var(--jaune)}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--gris)}
+.nav ul a:hover{color:var(--blanc)}
+.btn{display:inline-block;background:var(--jaune);color:#0A0E17;font-weight:700;padding:13px 22px;border-radius:999px;font-size:14px}
+.btn.ghost{background:transparent;color:var(--blanc);border:1px solid rgba(255,255,255,.25)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 0 40px}
+.kicker{color:var(--jaune);font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.02em;font-weight:900}
+h1 em{font-style:normal;color:var(--jaune)}
+.hero p{color:var(--gris);font-size:18px;margin:22px 0 30px;max-width:44ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.hero-img img{width:100%;display:block}
+.band{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);margin-top:30px}
+.band div{background:var(--noir);padding:22px 8px;text-align:center;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gris)}
+.band b{display:block;color:var(--blanc);font-size:15px;margin-bottom:4px}
+section{padding:78px 0}
+h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.01em;margin-bottom:14px}
+.lead{color:var(--gris);max-width:62ch;margin-bottom:38px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.card{border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:26px;background:rgba(255,255,255,.02)}
+.card h3{font-size:17px;margin-bottom:10px}
+.card p{color:var(--gris);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+th{color:var(--gris);font-weight:500}
+td:last-child,th:last-child{text-align:right}
+.note{color:var(--gris);font-size:12.5px;margin-top:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.icone{font-size:22px;margin-bottom:10px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+input{width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:var(--blanc);font-size:15px;margin-bottom:12px}
+input:focus{outline:2px solid var(--jaune);outline-offset:1px}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:34px 0;color:var(--gris);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a:hover{color:var(--blanc)}
+.legal{padding:40px 0 70px;color:var(--gris);font-size:13.5px}
+.legal h3{color:var(--blanc);font-size:15px;margin:22px 0 6px}
+@media (max-width:860px){.hero,.cols,.contact,.grid3{grid-template-columns:1fr}.band{grid-template-columns:1fr 1fr}.nav ul{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">ORY<span>X</span></div>
+  <ul>
+    <li><a href="#produit">Le produit</a></li>
+    <li><a href="#ingredients">Ingrédients</a></li>
+    <li><a href="#ou">Où acheter</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn" href="#ou">Trouver ORYX</a>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="kicker">Boisson énergisante · 33 cl</div>
+      <h1>L'énergie glacée qui réveille <em>la ville</em>.</h1>
+      <p>Taurine, vitamines B6 et B12, sans sucre ajouté. Une canette, un frisson, et la nuit peut commencer.</p>
+      <div class="cta">
+        <a class="btn" href="#produit">Découvrir ORYX</a>
+        <a class="btn ghost" href="#ingredients">Voir la composition</a>
+      </div>
+    </div>
+    <div class="hero-img"><img src="oryx.jpg" alt="Canette ORYX bleu électrique et jaune acide couverte de gouttes d'eau"></div>
+  </div>
+</div>
+
+<div class="band">
+  <div><b>33 cl</b>Sans sucre ajouté</div>
+  <div><b>Taurine</b>+ vitamines B6 et B12</div>
+  <div><b>Vegan</b>Sans gluten</div>
+  <div><b>Très frais</b>À boire glacé</div>
+</div>
+
+<section id="produit"><div class="wrap">
+  <h2>Pensée pour les nuits qui n'en finissent pas.</h2>
+  <p class="lead">ORYX est une boisson énergisante courte en sucre, longue en goût : agrumes glacés, pointe de gingembre, finale sèche. Elle se boit très fraîche, en 33 cl, parce qu'une seule canette suffit.</p>
+  <div class="cols">
+    <div class="card"><h3>Le goût</h3><p>Citron vert, pamplemousse et gingembre. Une attaque vive, une finale nette, sans lourdeur sucrée.</p></div>
+    <div class="card"><h3>Le format</h3><p>33 cl en aluminium, recyclable à l'infini. Canette slim, facile à glisser dans un sac.</p></div>
+  </div>
+</div></section>
+
+<section id="ingredients" style="background:rgba(255,255,255,.02)"><div class="wrap">
+  <h2>Ce qu'il y a dedans.</h2>
+  <p class="lead">Une recette simple, sans colorant artificiel, édulcorée au sucralose et à l'acésulfame K.</p>
+  <div class="cols">
+    <div>
+      <h3 style="margin-bottom:14px;font-size:16px">Ingrédients</h3>
+      <p style="color:var(--gris);font-size:15px">Eau gazéifiée, acidifiant (acide citrique), taurine (0,4 %), arômes naturels, caféine (0,03 %), édulcorants (sucralose, acésulfame K), vitamines (B3, B6, B12).</p>
+      <p class="note">Ne pas dépasser 2 canettes par jour. Déconseillé aux enfants, aux femmes enceintes et aux personnes sensibles à la caféine.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px;font-size:16px">Valeurs nutritionnelles</h3>
+      <table>
+        <tr><th>Pour 100 ml</th><th></th></tr>
+        <tr><td>Énergie</td><td>4 kcal</td></tr>
+        <tr><td>Matières grasses</td><td>0 g</td></tr>
+        <tr><td>Glucides</td><td>0 g</td></tr>
+        <tr><td>dont sucres</td><td>0 g</td></tr>
+        <tr><td>Protéines</td><td>0 g</td></tr>
+        <tr><td>Sel</td><td>0,02 g</td></tr>
+        <tr><td>Caféine</td><td>32 mg</td></tr>
+        <tr><td>Vitamine B6</td><td>0,28 mg</td></tr>
+        <tr><td>Vitamine B12</td><td>0,5 µg</td></tr>
+      </table>
+    </div>
+  </div>
+</div></section>
+
+<section id="ou"><div class="wrap">
+  <h2>Où trouver ORYX.</h2>
+  <p class="lead">Le lancement est prévu en France, d'abord en ligne puis en magasin de proximité. Laisse ton e-mail et tu sauras quand la première canette part.</p>
+  <div class="grid3">
+    <div class="card"><div class="icone">🛒</div><h3>Bientôt en ligne</h3><p>Vente directe par packs de 6 et 12, livrés en 48 h.</p></div>
+    <div class="card"><div class="icone">📍</div><h3>Magasins de proximité</h3><p>Épiceries, salles de sport et stations-service partenaires.</p></div>
+    <div class="card"><div class="icone">✉️</div><h3>Liste d'attente</h3><p>Sois prévenu en premier, sans publicité ni revente de données.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Une question, une commande, un partenariat ?</h2>
+    <p class="lead">Écris-nous directement, on répond sous 48 h ouvrées.</p>
+    <p style="font-size:17px">contact@oryx-energy.fr</p>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.msg').textContent='Merci ! Ton adresse est notée, on te prévient au lancement.';this.reset();">
+    <input type="email" placeholder="Ton e-mail" required>
+    <input type="text" placeholder="Ta ville (facultatif)">
+    <button class="btn" type="submit" style="border:0;cursor:pointer">Je veux être prévenu</button>
+    <p class="msg" style="color:var(--jaune);font-size:14px;margin-top:12px"></p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© 2026 ORYX — Tous droits réservés.</div>
+  <div><a href="#produit">Produit</a> · <a href="#ingredients">Ingrédients</a> · <a href="#contact">Contact</a> · <a href="#mentions">Mentions légales</a></div>
+</div></footer>
+
+<div class="legal wrap" id="mentions">
+  <h3>Mentions légales</h3>
+  <p>Site de présentation édité par ORYX. Contact : contact@oryx-energy.fr. Hébergement : GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis).</p>
+  <h3>Données personnelles</h3>
+  <p>Les adresses e-mail saisies servent uniquement à prévenir du lancement et ne sont ni revendues ni transmises à des tiers. Tu peux demander leur suppression à tout moment par e-mail.</p>
+  <h3>Boisson énergisante</h3>
+  <p>Consommation déconseillée aux enfants, aux femmes enceintes et allaitantes et aux personnes sensibles à la caféine. Ne pas dépasser 2 canettes de 33 cl par jour.</p>
+</div>
+</body>
+</html>
