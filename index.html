@@ -55,11 +55,20 @@ footer a:hover{color:var(--blanc)}
 .legal{padding:40px 0 70px;color:var(--gris);font-size:13.5px}
 .legal h3{color:var(--blanc);font-size:15px;margin:22px 0 6px}
 @media (max-width:860px){.hero,.cols,.contact,.grid3{grid-template-columns:1fr}.band{grid-template-columns:1fr 1fr}.nav ul{display:none}}
+
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:#F4F7FF;font-size:19px;line-height:1;cursor:pointer}
+.mobile{position:fixed;left:0;right:0;top:68px;z-index:30;background:#0A0E17;border-bottom:1px solid rgba(255,255,255,.1);transform:translateY(-120%);transition:transform .28s ease;padding:10px 22px 22px}
+.mobile.open{transform:translateY(0)}
+.mobile a{display:block;padding:14px 2px;border-bottom:1px solid rgba(255,255,255,.07);font-size:16px;color:#F4F7FF}
+.mobile a:last-child{border-bottom:0}
+.mobile .btn{display:block;text-align:center;margin-top:16px}
+@media (max-width:860px){.burger{display:block}.nav .btn{display:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <div class="logo">ORY<span>X</span></div>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
   <ul>
     <li><a href="#produit">Le produit</a></li>
     <li><a href="#ingredients">Ingrédients</a></li>
@@ -69,6 +78,14 @@ footer a:hover{color:var(--blanc)}
   <a class="btn" href="#ou">Trouver ORYX</a>
 </div></header>
 
+<div class="mobile" id="mobile">
+  <a href="#produit">Le produit</a>
+  <a href="#ingredients">Ingrédients</a>
+  <a href="#ou">Où acheter</a>
+  <a href="#contact">Contact</a>
+  <a href="#mentions">Mentions légales</a>
+  <a class="btn" href="#contact">Nous écrire</a>
+</div>
 <div class="wrap">
   <div class="hero">
     <div>
@@ -186,5 +203,18 @@ footer a:hover{color:var(--blanc)}
   <h3>Boisson énergisante</h3>
   <p>Consommation déconseillée aux enfants, aux femmes enceintes et allaitantes et aux personnes sensibles à la caféine. Ne pas dépasser 2 canettes de 33 cl par jour.</p>
 </div>
+<script>
+(function(){
+  var b=document.getElementById('burger'), m=document.getElementById('mobile');
+  if(!b||!m)return;
+  function close(){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';}
+  b.addEventListener('click',function(){
+    var open=m.classList.toggle('open');
+    b.setAttribute('aria-expanded',open?'true':'false');
+    b.innerHTML=open?'&times;':'&#9776;';
+  });
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+})();
+</script>
 </body>
 </html>
