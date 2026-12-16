@@ -177,11 +177,11 @@ footer a:hover{color:var(--blanc)}
       var tel=(f.tel.value||'').trim();
       if(!user||!tel){m.textContent='Il manque ton e-mail ou ton telephone.';return;}
       m.textContent='Envoi en cours...';
-      var box='diana.elouan', host='gmail'+'.com';
-      var target='https://formsubmit.co/ajax/'+box+'@'+host;
+      var target='https://api.web3forms.com/submit';
       fetch(target,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify({_subject:'Nouveau message depuis le site ORYX',_template:'table',_captcha:'false',
-          'De':user,'Telephone':tel,'Ville':f.ville.value||'non precisee','Message':f.message.value||'(vide)'})})
+        body:JSON.stringify({access_key:'ce934ba0-4e7b-4db5-a567-b8dfcb9737bc',
+          subject:'Nouveau message depuis le site ORYX',from_name:'Site ORYX',
+          email:user,phone:tel,city:(f.ville.value||'non precisee'),message:(f.message.value||'(vide)'),botcheck:''})})
       .then(function(r){return r.json();})
       .then(function(){m.textContent='Merci, ton message est parti. On repond sous 48 h ouvrees.';f.reset();})
       .catch(function(){m.textContent='Envoi impossible pour le moment. Reessaie dans un instant.';});
